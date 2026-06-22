@@ -37,7 +37,7 @@ server = [
     "fastapi>=0.109,<1.0",
     "uvicorn[standard]>=0.25,<1.0",
     "sse-starlette>=2.0,<3.0",
-    "structlog>=24.0,<26.0",
+    "structlog>=24.0,<27.0",
     "prometheus-client>=0.20,<1.0",
 ]
 ollama = [
